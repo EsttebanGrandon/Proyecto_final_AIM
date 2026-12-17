@@ -1,0 +1,9 @@
+# PyTorch se instala aparte, con soporte CUDA 12.6:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+anomalib==2.7.1
+scikit-learn
+pandas
+matplotlib
+pillow
+numpy
+ipykernel

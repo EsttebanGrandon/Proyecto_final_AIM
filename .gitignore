@@ -1,0 +1,21 @@
+# Entornos virtuales (incluida la carpeta interior proyecto_screw/ que contiene el venv)
+venv/
+.venv/
+proyecto_screw/
+
+# Dataset (se descarga desde MVTec; licencia CC BY-NC-SA 4.0)
+screw/
+*.tar.xz
+*.tar.gz
+*.zip
+
+# Salidas que se regeneran al ejecutar el notebook
+results/
+lightning_logs/
+
+# Archivos temporales
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db

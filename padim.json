@@ -1,0 +1,16 @@
+{
+  "general": {
+    "image_AUROC": 0.7894035577774048,
+    "image_F1Score": 0.8740741014480591,
+    "pixel_AUROC": 0.9773048758506775,
+    "pixel_F1Score": 0.21629396080970764,
+    "tiempo_fit_s": 23.6
+  },
+  "por_tipo": {
+    "manipulated_front": 0.9120934959349594,
+    "scratch_head": 0.818089430894309,
+    "scratch_neck": 0.7482926829268293,
+    "thread_side": 0.7195121951219512,
+    "thread_top": 0.7460233297985154
+  }
+}
